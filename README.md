@@ -97,7 +97,7 @@ I diagnosed and fixed this one independently.
 - **Change:** created the reverse zone and DC01's PTR record.
 - **After:** the server name appeared and the timeout did not.
 
-> TODO (Ali): which of the two symptoms does the PTR record explain, and what can you not conclude?
+The PTR record explains `Server: Unknown`. `nslookup` looks up the name of the DNS server it is using, and until I added the record, DNS had no name for `192.168.122.10`. It does not prove what caused the timeout. The timeout was gone in the later lookup, but I did not test it separately, so I list it as an open issue.
 
 ## Open issues
 
