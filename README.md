@@ -109,7 +109,9 @@ The PTR record explains `Server: Unknown`. `nslookup` looks up the name of the D
 
 ## Lessons learned
 
-> TODO (Ali): one or two things you would do differently or check earlier next time.
+- **Plan time for problems.** Setting up a server takes longer than the main steps suggest, because you run into problems you didn't know existed and have to solve them along the way.
+- **Document while working.** Writing notes took a large share of the time, but it taught me what I had done. If a problem comes back, I can follow my own notes to solve it.
+- **Commands take practice.** Learning what Linux and Windows commands do, not just typing them, took most of my time, and I'm still working on it.
 
 ## Skills practiced
 
