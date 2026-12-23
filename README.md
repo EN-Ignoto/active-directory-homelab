@@ -89,7 +89,7 @@ I diagnosed and fixed this one independently.
 - **Fix:** started each socket with `sudo systemctl start`.
 - **Verification:** each socket showed `active (listening)`, and retrying the setup got past each error.
 
-> TODO (Ali): what is the difference between "enabled" and "active", and how did you know where to look?
+**Enabled** means the unit is set to start automatically at boot. **Active** means it is running at that moment, so a unit can be enabled but not active. The error message named the missing socket, so I checked that unit with `systemctl status`. Once a socket is active, it listens and starts its service when something connects.
 
 ### DNS lookups showed an unknown server name
 
