@@ -61,7 +61,9 @@ Active Directory needs DNS to find domain controllers and their services. DC01 r
 
 ### Why time synchronization matters in a domain
 
-> TODO (Ali): in your own words, 3 to 5 sentences.
+Time synchronization matters in a domain mainly for authentication. Kerberos, the authentication protocol, allows a time difference of 5 minutes by default. If a domain computer's clock is further off than that, Kerberos sign-in can fail even when the username and password are right.
+
+This limit protects against replay attacks, where an attacker captures a valid sign-in message and sends it again later. An old timestamp helps the server reject the copy.
 
 ## Verification
 
